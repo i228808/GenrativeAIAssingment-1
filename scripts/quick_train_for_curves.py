@@ -7,10 +7,10 @@ import numpy as np
 import torch
 
 from config import Config
-from data_loader import load_data_from_folders, create_data_splits
-from preprocessing import create_data_loaders
-from models import build_model
-from training import train_model, save_training_results
+from src.data.data_loader import load_data_from_folders, create_data_splits
+from src.data.preprocessing import create_data_loaders
+from src.models.models import build_model
+from src.training.training import train_model, save_training_results
 
 
 def set_seeds(seed: int = 42):
@@ -71,5 +71,6 @@ def main():
 
 if __name__ == "__main__":
     main()
+
 
 

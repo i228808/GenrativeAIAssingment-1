@@ -11,11 +11,11 @@ import matplotlib.pyplot as plt
 import torch
 
 # Local imports
-from config import Config
-from data_loader import load_data_from_folders, plot_sample_images
-from preprocessing import show_augmentation_examples
-from evaluation import ModelEvaluator
-from visualization import plot_sample_predictions
+from src.config.config import Config
+from src.data.data_loader import load_data_from_folders, plot_sample_images
+from src.data.preprocessing import show_augmentation_examples
+from src.evaluation.evaluation import ModelEvaluator
+from src.visualization.visualization import plot_sample_predictions
 
 # Reuse the exact architecture and loader that matches saved weights
 from load_and_evaluate import AdvancedCNN, create_test_loader
@@ -199,5 +199,6 @@ def main():
 
 if __name__ == "__main__":
     main()
+
 
 

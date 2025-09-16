@@ -10,8 +10,8 @@ import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 
-from data_loader import load_data_from_folders, create_data_splits, SignLanguageDataset
-from training import train_model, save_training_results
+from src.data.data_loader import load_data_from_folders, create_data_splits, SignLanguageDataset
+from src.training.training import train_model, save_training_results
 from load_and_evaluate import AdvancedCNN
 
 
@@ -111,5 +111,6 @@ def main():
 
 if __name__ == '__main__':
     main()
+
 
 

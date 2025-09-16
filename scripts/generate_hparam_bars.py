@@ -11,10 +11,10 @@ import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 
-from data_loader import load_data_from_folders, create_data_splits, SignLanguageDataset
-from training import train_model
+from src.data.data_loader import load_data_from_folders, create_data_splits, SignLanguageDataset
+from src.training.training import train_model
 from load_and_evaluate import AdvancedCNN
-from evaluation import ModelEvaluator
+from src.evaluation.evaluation import ModelEvaluator
 
 
 def set_seeds(seed: int = 42):
@@ -151,5 +151,6 @@ def main():
 
 if __name__ == '__main__':
     main()
+
 
 
