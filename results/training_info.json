@@ -1,0 +1,34 @@
+{
+  "start_time": 1758035799.3972552,
+  "config": {
+    "DEVICE": "cuda",
+    "EPOCHS": 30,
+    "BATCH_SIZE": 64,
+    "LEARNING_RATE": 0.001,
+    "OPTIMIZER": "Adam",
+    "L1_LAMBDA": 0.0,
+    "L2_LAMBDA": 0.0001,
+    "USE_SCHEDULER": true,
+    "SCHEDULER_TYPE": "ReduceLROnPlateau",
+    "SCHEDULER_PATIENCE": 5,
+    "SCHEDULER_FACTOR": 0.5,
+    "EARLY_STOPPING": true,
+    "EARLY_STOPPING_PATIENCE": 8,
+    "EARLY_STOPPING_MIN_DELTA": 0.0001,
+    "USE_MIXED_PRECISION": true
+  },
+  "device": "cuda",
+  "mixed_precision": true,
+  "early_stopped": false,
+  "best_epoch": 29,
+  "end_time": 1758036005.6721606,
+  "total_time": 206.27490544319153,
+  "best_metrics": {
+    "epoch": 29,
+    "train_loss": 0.05701935574736284,
+    "train_acc": 98.33564493758668,
+    "val_loss": 0.007314347568899393,
+    "val_acc": 100.0,
+    "learning_rate": 0.001
+  }
+}
