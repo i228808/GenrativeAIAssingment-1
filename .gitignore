@@ -1,2 +1,51 @@
-obsolete
-Dataset
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+.build/
+dist/
+build/
+.python-version
+.venv/
+venv/
+.ipynb_checkpoints/
+.mypy_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+.cache/
+ruff_cache/
+
+# IDE
+.idea/
+
+# Artifacts & outputs
+results/
+models/weights/
+obsolete/**/sweep_*_best.pth
+
+# Data (local dataset)
+Dataset/
+
+# Logs
+*.log
+
+# LaTeX (reports)
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+
+# Generated PDFs in docs
+docs/*.pdf
+config.bat
+node_modules
