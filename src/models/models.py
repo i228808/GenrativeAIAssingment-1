@@ -443,7 +443,7 @@ def model_summary(model: nn.Module, input_size: tuple = (1, 1, 64, 64)) -> str:
 
 if __name__ == "__main__":
     # Test model creation
-    from config import Config
+    from src.config.config import Config
     
     config = Config().to_dict()
     
@@ -458,3 +458,4 @@ if __name__ == "__main__":
     print(model_summary(enhanced_model))
     
     print("Model architectures tested successfully!")
+

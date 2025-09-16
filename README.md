@@ -321,3 +321,12 @@ This project is provided for educational and research purposes. Please cite appr
 **Happy Learning! 🚀**
 
 For questions or issues, please check the troubleshooting section or create an issue in the project repository.
+
+
+## New Structure (in chore/structure-refactor)
+- src/ (core modules)
+- scripts/ (entry scripts)
+- models/weights/ (checkpoints)
+- results/ (artifacts)
+- docs/ (architecture & migrations)
+- obsolete/2025-09-16/ (archived)

@@ -289,7 +289,7 @@ def create_data_loaders(train_paths: List[str], train_labels: List[int],
     Returns:
         Tuple of (train_loader, val_loader, test_loader, dataset_stats)
     """
-    from data_loader import SignLanguageDataset
+    from src.data.data_loader import SignLanguageDataset
     
     # Create subset of training data if needed
     if training_fraction < 1.0:
@@ -410,3 +410,4 @@ if __name__ == "__main__":
     
     # This would be run as part of the main pipeline
     print("Preprocessing module loaded successfully!")
+

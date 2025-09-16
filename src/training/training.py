@@ -272,7 +272,7 @@ def train_model(model: nn.Module, train_loader, val_loader, config: Dict[str, An
     criterion = nn.CrossEntropyLoss()
     
     # Optimizer and scheduler
-    from models import create_optimizer, create_scheduler
+    from src.models.models import create_optimizer, create_scheduler
     optimizer = create_optimizer(model, config)
     scheduler = create_scheduler(optimizer, config)
     
@@ -513,3 +513,4 @@ if __name__ == "__main__":
     
     # Test L1 regularization (would need a model)
     print("Training utilities ready!")
+
