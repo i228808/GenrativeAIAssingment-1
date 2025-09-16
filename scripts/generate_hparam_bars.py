@@ -13,7 +13,7 @@ import matplotlib.pyplot as plt
 
 from src.data.data_loader import load_data_from_folders, create_data_splits, SignLanguageDataset
 from src.training.training import train_model
-from load_and_evaluate import AdvancedCNN
+from apps.load_and_evaluate import AdvancedCNN
 from src.evaluation.evaluation import ModelEvaluator
 
 
@@ -151,6 +151,7 @@ def main():
 
 if __name__ == '__main__':
     main()
+
 
 
 
